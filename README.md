@@ -1,6 +1,6 @@
 # BrotherEye
 
-**Nothing boots unseen.**   To put it simply; it is a bootloop protector for Magisk and KernelSU. If a module sends your phone into a bootloop, BrotherEye finds it and shuts it off.
+**Nothing boots unseen.**   To put it simply; it is a smart bootloop protector for Magisk and KernelSU. If a module sends your phone into a bootloop, BrotherEye finds it and shuts it off, by targeting only the problematic module instead of caressing every module at hand.
 
 ## Features
 
