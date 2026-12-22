@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="BrotherEye" width="300">
-
-# BrotherEye
-
-### 👁 Nothing boots unseen.
+<img src="banner.png" alt="BrotherEye: Nothing boots unseen" width="100%">
 
 A smart bootloop protector for **Magisk** and **KernelSU**
 
