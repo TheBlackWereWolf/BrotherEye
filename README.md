@@ -41,7 +41,7 @@ When your phone keeps failing to boot, BrotherEye escalates one stage at a time,
 
 **Requires** Magisk or KernelSU on arm64 or x86_64.
 
-1. Download `BrotherEye_v1_6.zip` from [Releases](https://github.com/TheBlackWereWolf/BrotherEye/releases/latest).
+1. Download `BrotherEye_v1_7.zip` from [Releases](https://github.com/TheBlackWereWolf/BrotherEye/releases/latest).
 2. Flash it from the **Modules** tab of your root manager.
 3. Pick your options with the volume keys, then reboot.
 
