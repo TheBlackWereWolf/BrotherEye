@@ -3,7 +3,7 @@
 <img src="banner.png" alt="BrotherEye: Nothing boots unseen" width="100%">
 
 <a href="https://github.com/TheBlackWereWolf/BrotherEye/releases/latest"><img alt="Download the latest release" src="https://img.shields.io/github/v/release/TheBlackWereWolf/BrotherEye?style=for-the-badge&label=Download&color=c62828&logo=github&logoColor=white"></a>
-<a href="https://github.com/TheBlackWereWolf/BrotherEye/releases"><img alt="Total downloads and release notes" src="https://img.shields.io/github/downloads/TheBlackWereWolf/BrotherEye/total?style=for-the-badge&label=Downloads&color=2e7d32"></a>
+<a href="https://github.com/TheBlackWereWolf/BrotherEye/releases"><img alt="Total downloads and release notes" src="https://img.shields.io/github/downloads/TheBlackWereWolf/BrotherEye/total?cacheSeconds=3600&style=for-the-badge&label=Downloads&color=2e7d32"></a>
 <a href="https://github.com/TheBlackWereWolf/BrotherEye/issues"><img alt="Report a bug" src="https://img.shields.io/github/issues/TheBlackWereWolf/BrotherEye?style=for-the-badge&label=Report%20a%20bug&color=ef6c00"></a>
 
 ![Magisk](https://img.shields.io/badge/Magisk-supported-00AF9C?style=flat-square)
